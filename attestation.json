@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorabyss",
   "repo": "NDesumeur/neodex-plugin-decor-abyss",
-  "version": "1.0.0",
-  "sha256": "14be7e772b6eda8aaf6c607994acb11f45ed3f1cb72d818f9f43e7b9bb4c9109",
-  "approvedAt": "2026-11-22T19:05:25.690Z",
+  "version": "1.1.0",
+  "sha256": "fe8a1d269df8f489566e6695122ca82ed0aada4afeb2e5b40251320512eff13c",
+  "approvedAt": "2026-12-25T02:28:41.905Z",
   "neobase": ">=4.1.0",
-  "signature": "Ie1eOYmLXVbUTGmQViWqcuxzHJuVz3dINdHhUiYwbi4sfqrvQJd1IPKhSSthVyvVbaoGh/8LDqduZaV8v+nyAQ=="
+  "signature": "ktVib+vaMHjGoVIpGA/1k9qSK/5Zo9De7XyHw8y0UZQHOclNOAOj4l9FKb2NPhSpZ7o1FrRwvTjnGnzZojXPCg=="
 }
